@@ -1,0 +1,104 @@
+FOCUSRENT — REFERENCES
+Accessed 27 November 2026.
+
+ASSIGNMENT
+O272-COMP6800-DX01-00.docx — BINUS Human and Computer Interaction project brief supplied by the user. Company name, Jakarta location, establishment in 2014, and Zero Dust Protocol originate in this fictional case. Detailed protocol steps are original demonstration copy.
+
+VISUAL INSPIRATION
+https://www.halcyon.co.nz/ — editorial spacing, large photography, restrained navigation and technical product rows.
+https://www.awwwards.com/sites/kick-game — user-supplied screenshot reference; web page timed out.
+https://dribbble.com/shots/25869742-E-commerce-Website-Design — Ronas IT; product spacing and simple commerce hierarchy.
+No source website code or layouts were copied.
+
+DATASET REFERENCE
+https://www.kaggle.com/datasets/crawford/1000-cameras-dataset
+The requested dataset page was consulted as a reference, but its contents were not available as readable data in this session. No data import is claimed. The collection uses the permitted supplement of manufacturer product information below to cover modern cinema equipment and lenses.
+
+PRODUCT INFORMATION
+ARRI ALEXA 35:
+https://www.arri.com/en/cine-systems/cine-cameras/legacy-cine-cameras/alexa-35
+Sony BURANO:
+https://pro.sony/en_ID/products/digital-cinema-cameras/burano
+Sony FX6:
+https://pro.sony/s3/2024/02/12095925/Sony_Cinema_Line_Chart_2024.pdf
+Sony FX3A:
+https://www.sony.co.id/en/electronics/interchangeable-lens-cameras/ilme-fx3a/specifications
+Canon EOS C50:
+https://asia.canon/en/business/eos-c50/main/product
+https://www.usa.canon.com/support/p/eos-c50
+Blackmagic Pocket Cinema Camera 4K, 6K G2 and 6K Pro:
+https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera
+ZEISS CP.3 XD 18mm T2.9:
+https://www.zeiss.com/photonics-and-optics/en/cinematography/lenses/compact-prime-cp-3-lenses.html
+Canon Sumire CN-E24mm T1.5 FP X:
+https://id.canon/en/business/cn-e24mm-t1-5-fp-x/main/product?category=videography-solutions&subCategory=cinema-eos-lenses
+Cooke SP3:
+https://cookeoptics.com/lens/sp3/
+DZOFilm VESPID:
+https://dzofilm.com/en/lens/prime/vespid-prime
+https://welabplus.com/wp-content/uploads/2021/05/LENTE-DZOFILM-VESPID.pdf — manufacturer lens guide hosted by a rental company.
+GoPro HERO13 Black:
+https://gopro.com/en/us/shop/cameras/buy/hero13black/CHDHX-131-master.html?option-id=HERO13SB-SB&tab=tech-specs
+Insta360 X5:
+https://www.insta360.com/specs/x5
+
+SAMPLE RATES AND POLICIES
+https://barakamediacinema.com/ — Jakarta rental-market reference for the scale of equipment day rates. Website prices are fictional sample rates, not live quotations or verified FocusRent prices.
+Lens set contents and fitted mounts describe the demonstration rental configuration. Actual frame rates depend on recording format, sensor area and firmware. Camera bodies and individual lenses are separate items unless marked as a set; pictured accessories are illustrative.
+Age 18+, 1–30 days, late fees, inspection process and other operational/legal terms are fictional demonstration policies. No payment, real availability check, reservation or personal-data storage occurs.
+
+PHOTOGRAPHY AND PRODUCT ASSETS
+Product photographs remain the property of their respective owners. Included for this educational demonstration; no endorsement or commercial reuse licence is claimed. Film-set imagery illustrates filmmaking and is not presented as a photograph of FocusRent premises or employees.
+Blackmagic Design supplies on-set.jpg, camera-detail.jpg and the three Pocket camera images.
+ZEISS supplies zeiss-cp3.jpg (the pictured CP.3 XD 18mm lens).
+Other product images were retrieved from Baraka Media Cinema's public catalogue. Its Canon Sumire photograph shows the 24mm model, and its VESPID photograph shows the original VESPID family, despite the supplier card being labelled VESPID II. The demonstration names follow the pictured equipment.
+
+LOCAL FILE → ORIGINAL ASSET URL
+
+assets/images/on-set.jpg
+https://images.blackmagicdesign.com/images/products/blackmagicpocketcinemacamera/landing/uses/uses-md.jpg?_v=1652932976
+
+assets/images/camera-detail.jpg
+https://images.blackmagicdesign.com/images/products/blackmagicpocketcinemacamera/landing/design/design-1.jpg?_v=1620884101
+
+assets/images/pocket-4k.jpg
+https://images.blackmagicdesign.com/images/products/blackmagicpocketcinemacamera/product-grid/blackmagic-pocket-cinema-camera-4k.jpg?_v=1709252069
+
+assets/images/pocket-6k-g2.jpg
+https://images.blackmagicdesign.com/images/products/blackmagicpocketcinemacamera/product-grid/blackmagic-pocket-cinema-camera-6k-g2.jpg?_v=1709252069
+
+assets/images/pocket-6k-pro.jpg
+https://images.blackmagicdesign.com/images/products/blackmagicpocketcinemacamera/product-grid/blackmagic-pocket-cinema-camera-6k-pro.jpg?_v=1709252069
+
+assets/images/alexa-35.png
+https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/arri-alexa-35-s35-1794984437387-1794984438675.png
+
+assets/images/burano.jpg
+https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/sony-burano-8-6k-ff-1794984436942-1794984437987.jpg
+
+assets/images/fx6.webp
+https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/sony-fx6-cinema-line-ff-1794984439923-1794984440495.webp
+
+assets/images/fx3a.png
+https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/sony-fx3a-cinema-line-ff-1794984443803-1794984445163.png
+
+assets/images/cooke-sp3.jpg
+https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/cooke-sp3-prime-lens-set-1794984492046-1794984492825.jpg
+
+assets/images/canon-sumire.jpg
+https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/canon-sumire-prime-lens-package-17949844-1794984498823.jpg
+
+assets/images/vespid.jpg
+https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/dzo-vespid-prime-ii-lens-set-17949844798-1794984482695.jpg
+
+assets/images/zeiss-cp3.jpg
+https://www.zeiss.com/content/dam/pno/images/cinematography/products/compact-prime-cp-3-lenses/product-slideshow/zeiss-compact-prime-cp-3-lenses-product-01.jpg/_jcr_content/renditions/original.image_file.768.576.file/zeiss-compact-prime-cp-3-lenses-product-01.jpg
+
+assets/images/gopro-13.png
+https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/gopro-hero-13-black-edition-179498444927-1794984451253.png
+
+assets/images/insta-x5.png
+https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/insta-360-x5-1794984449861-1794984452542.png
+
+assets/images/canon-c50.webp
+https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/canon-eos-c50-7k-ff-1794984441094-1794984441879.webp
