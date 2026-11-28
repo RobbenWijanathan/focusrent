@@ -211,9 +211,9 @@ input::placeholder { color: var(--muted); opacity: 1; }
 .terms-nav a:hover { color: var(--accent); border-color: var(--accent); }
 .terms-section + .terms-section { margin-top: 30px; }
 .terms-section > h2 { font-size: 24px; text-transform: uppercase; margin-bottom: 14px; }
-.policy-group + .policy-group { margin-top: 22px; }
-.policy-group > h3 { font-size: 13px; letter-spacing: .02em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; }
-.policy-note { font-size: 12px; color: var(--muted); margin-bottom: 18px; }
+.policy-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 28px; }
+.policy-group { min-width: 0; border-top: 2px solid var(--ink); padding-top: 16px; }
+.policy-group > h3 { font-size: 16px; text-transform: uppercase; margin-bottom: 14px; }
 .policy { padding: 18px 0; border-top: 1px solid var(--line); }
 .policy > summary { display: flex; justify-content: space-between; align-items: center; gap: 20px; list-style: none; }
 .policy > summary::-webkit-details-marker { display: none; }
@@ -312,6 +312,7 @@ input::placeholder { color: var(--muted); opacity: 1; }
   .protocol-photo { height: 240px; }
   .protocol-steps { grid-template-columns: 1fr 1fr; gap: 24px; }
   .terms-content { padding: 0 16px 24px; }
+  .policy-groups { grid-template-columns: 1fr; gap: 24px; }
   .policy h3, .policy h4 { font-size: 20px; }
 }
 @media screen and (max-width: 380px) {
