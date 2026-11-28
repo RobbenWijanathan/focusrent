@@ -102,3 +102,15 @@ https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/ins
 
 assets/images/canon-c50.webp
 https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/canon-eos-c50-7k-ff-1794984441094-1794984441879.webp
+
+DESIGN REFINEMENT
+User-supplied Kick Game screenshots: centered masthead with search and booking utilities, secondary navigation with equipment menu, wide hero, horizontal image shortcuts, category tiles, catalogue grid, and two-column equipment preview / booking form.
+Original FocusRent implementation. No Kick Game source code or shoe assets used.
+Arial and Helvetica use local system fonts. White interface, black text and solid red accents.
+No theme toggle or browser storage is used. Reservations remain front-end-only.
+
+28 November 2026 refinement:
+User-supplied Kick Game screenshot informed the search control, rectangular buttons, image panels, and soft hero-edge treatment. The hero blur and dissolve use CSS over the existing local on-set.jpg photograph.
+assets/images/search.svg is an original magnifying-glass icon drawn for this project.
+The About page reuses the credited local Blackmagic Design, ARRI ALEXA 35, and Cooke SP3 photographs. Images illustrate filmmaking and rental equipment; they do not depict FocusRent staff or facilities.
+FAQ answers summarize the existing demonstration rental policies. All rental limits and fees remain fictional sample policies.

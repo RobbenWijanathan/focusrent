@@ -3,51 +3,68 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="FocusRent — cinema cameras and precision lenses in Jakarta. Explore equipment and plan your next production.">
-  <meta name="theme-color" content="#20211f">
-  <title>Book equipment — FocusRent</title>
-  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="Cinema cameras and lenses for hire in Jakarta. Browse FocusRent equipment, day rates, and rental details.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Book equipment - FocusRent</title>
   <script src="js/script.js" defer></script>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="logo" href="index.html" aria-label="FocusRent home"><span class="logo-mark" aria-hidden="true"></span>FocusRent</a>
-    <span class="location">Jakarta, ID<br>Est. 2014</span>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu +</button>
-    <nav class="site-nav" id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a>
-<a href="catalogue.html">Catalogue</a>
-<a href="about.html">About us</a>
-<a href="terms.html">Terms & conditions</a>
-<a href="booking.html" class="nav-book" aria-current="page">Book equipment <span aria-hidden="true">↗</span></a>
-</nav>
+    <div class="service-bar"><span>Jakarta &middot; Since 2014</span><span>24-hour rentals</span><a href="about.html#zero-dust">Zero Dust Protocol</a></div>
+    <div class="masthead">
+      <a class="logo" href="index.html" aria-label="FocusRent home">FocusRent</a>
+      <form class="header-search" role="search" action="catalogue.html" method="get">
+        <img class="search-icon" src="assets/images/search.svg" width="20" height="20" alt="" aria-hidden="true">
+        <input id="search" type="search" name="q" aria-label="Search equipment" placeholder="Search equipment">
+        <button type="submit">Search <span aria-hidden="true">&#8594;</span></button>
+      </form>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu +</button>
+    </div>
+    <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="catalogue.html">Catalogue</a>
+      <details class="equipment-menu" id="equipment-menu"><summary>Equipment</summary>
+        <div class="mega-menu">
+          <div><h2>By category</h2><a href="catalogue.html?category=cinema">Cinema cameras</a><a href="catalogue.html?category=digital">Digital cameras</a><a href="catalogue.html?category=lens">Lenses</a><a href="catalogue.html?category=lens&amp;q=set">Lens sets</a></div>
+          <div><h2>By brand</h2><div class="menu-brands"><a href="catalogue.html?brand=ARRI">ARRI</a><a href="catalogue.html?brand=Sony">Sony</a><a href="catalogue.html?brand=Canon">Canon</a><a href="catalogue.html?brand=Blackmagic%20Design">Blackmagic Design</a><a href="catalogue.html?brand=Zeiss">Zeiss</a><a href="catalogue.html?brand=Cooke">Cooke</a><a href="catalogue.html?brand=GoPro">GoPro</a><a href="catalogue.html?brand=Insta360">Insta360</a></div></div>
+          <a class="menu-feature" href="booking.html?equipment=alexa-35"><img src="assets/images/alexa-35.png" alt="ARRI ALEXA 35"><span>ARRI ALEXA 35 <span aria-hidden="true">&#8599;</span></span></a>
+        </div>
+      </details>
+      <a href="about.html">About</a>
+      <a href="terms.html">Rental terms</a>
+    </nav>
   </header>
   <main id="main">
-    <section class="page-heading"><p class="eyebrow">Plan your production</p><div class="page-heading-row"><h1>Your next take.</h1><p>Choose your equipment and rental dates.<br>We'll put the details in focus.</p></div></section>
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Booking</span></nav>
+    <section class="page-heading"><h1>Book equipment</h1></section>
     <div class="booking-layout">
+      <aside class="estimate" aria-label="Rental estimate">
+        <div id="estimate-empty" class="estimate-empty"><img src="assets/images/camera-detail.jpg" alt="Cinema camera controls"><p>Select equipment to see your estimate.</p></div><img id="estimate-image" class="estimate-image" alt="" hidden><h2 id="estimate-name" hidden></h2>
+        <div class="summary-row"><span>Daily rate</span><span id="daily-rate">-</span></div><div class="summary-row"><span>Duration</span><span id="summary-duration">1 day</span></div><div class="summary-row"><span>Rental date</span><span id="summary-date">Select a date</span></div><div class="summary-row"><span>Return date</span><span id="return-date">-</span></div><div class="summary-row summary-total" aria-live="polite" aria-atomic="true"><span>Estimated total</span><strong id="estimated-total">-</strong></div><p class="small-note">Return at the collection time.</p>
+      </aside>
       <div><form id="booking-form" novalidate>
-        <section class="form-section"><h2><span>01</span>Your details</h2><div class="form-grid">
-          <div class="field"><label for="full-name">Full name</label><input type="text" id="full-name" name="fullName" autocomplete="name" maxlength="100" placeholder="Name as shown on your ID" aria-required="true" aria-describedby="full-name-error"><p class="error" id="full-name-error"></p></div>
-          <div class="field"><label for="phone">Phone number</label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="numeric" maxlength="20" placeholder="e.g. 081234567890" aria-required="true" aria-describedby="phone-help phone-error"><p class="field-help" id="phone-help">10–15 digits, without spaces or a + sign.</p><p class="error" id="phone-error"></p></div>
+        <section class="form-section"><h2>Your details</h2><div class="form-grid">
+          <div class="field"><label for="full-name">Full name</label><input type="text" id="full-name" name="fullName" autocomplete="name" maxlength="100" placeholder="Name on your ID" aria-required="true" aria-describedby="full-name-error"><p class="error" id="full-name-error"></p></div>
+          <div class="field"><label for="phone">Phone number</label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="numeric" maxlength="20" placeholder="081234567890" aria-required="true" aria-describedby="phone-help phone-error"><p class="field-help" id="phone-help">10-15 digits. No spaces or +.</p><p class="error" id="phone-error"></p></div>
         </div></section>
-        <section class="form-section"><h2><span>02</span>Equipment & dates</h2><div class="form-grid">
-          <div class="field field-wide"><label for="equipment">Equipment</label><select id="equipment" name="equipment" aria-required="true" aria-describedby="equipment-error"><option value="">Select your equipment</option></select><p class="error" id="equipment-error"></p></div>
-          <div class="field"><label for="rental-date">Rental date</label><input type="date" id="rental-date" name="rentalDate" aria-required="true" aria-describedby="rental-date-help rental-date-error"><p class="field-help" id="rental-date-help">Dates follow Jakarta time (WIB).</p><p class="error" id="rental-date-error"></p></div>
-          <div class="field"><label for="duration">Rental duration (days)</label><input type="number" id="duration" name="duration" min="1" max="30" step="1" value="1" inputmode="numeric" aria-required="true" aria-describedby="duration-help duration-error"><p class="field-help" id="duration-help">1–30 days. Each day is a full 24 hours.</p><p class="error" id="duration-error"></p></div>
+        <section class="form-section"><h2>Equipment &amp; dates</h2><div class="form-grid">
+          <div class="field field-wide"><label for="equipment">Equipment</label><select id="equipment" name="equipment" aria-required="true" aria-describedby="equipment-error"><option value="">Select equipment</option></select><p class="error" id="equipment-error"></p></div>
+          <div class="field"><label for="rental-date">Rental date</label><input type="date" id="rental-date" name="rentalDate" aria-required="true" aria-describedby="rental-date-help rental-date-error"><p class="field-help" id="rental-date-help">Jakarta time (WIB).</p><p class="error" id="rental-date-error"></p></div>
+          <div class="field"><label for="duration">Duration (days)</label><input type="number" id="duration" name="duration" min="1" max="30" step="1" value="1" inputmode="numeric" aria-required="true" aria-describedby="duration-help duration-error"><p class="field-help" id="duration-help">1-30 days, 24 hours each.</p><p class="error" id="duration-error"></p></div>
         </div></section>
-        <div class="form-section"><div class="check-row"><input type="checkbox" id="terms" name="terms" aria-required="true" aria-describedby="terms-error"><label for="terms">I have read and agree to the <a href="terms.html" target="_blank" rel="noopener">Terms & Conditions (opens in a new tab)</a>.</label></div><p class="error" id="terms-error"></p><button type="submit" class="button button-dark submit-button">Submit reservation <span aria-hidden="true">↗</span></button><p class="small-note">All fields are required. This is a demonstration: no booking is sent and no personal details are saved.</p></div>
+        <div class="form-section"><div class="check-row"><input type="checkbox" id="terms" name="terms" aria-required="true" aria-describedby="terms-error"><label for="terms">I agree to the <a href="terms.html" target="_blank" rel="noopener" aria-label="Terms and Conditions (opens in a new tab)">Terms &amp; Conditions</a>.</label></div><p class="error" id="terms-error"></p><button type="submit" class="button button-dark submit-button">Review reservation</button></div>
       </form>
-      <div id="form-status" class="form-status" role="status" tabindex="-1" hidden><p class="eyebrow">Details validated</p><h2>You're ready for the next take.</h2><p id="confirmation-text"></p><p>This is a demo confirmation. No actual reservation has been made.</p><button class="button" type="button" id="new-booking">Start another reservation <span aria-hidden="true">↗</span></button></div>
-      <noscript><p>Please enable JavaScript to validate your reservation and see the rental estimate.</p></noscript></div>
-      <aside class="estimate" aria-label="Rental estimate"><p class="eyebrow">Your rental estimate</p><div id="estimate-empty" class="estimate-empty">Select equipment to get started.</div><img id="estimate-image" class="estimate-image" alt="" hidden><h2 id="estimate-name">Your equipment</h2><p class="estimate-category" id="estimate-category">Camera body or lens</p><div class="summary-row"><span>Daily rate</span><span id="daily-rate">—</span></div><div class="summary-row"><span>Duration</span><span id="summary-duration">1 day</span></div><div class="summary-row"><span>Rental date</span><span id="summary-date">Select a date</span></div><div class="summary-row"><span>Return date</span><span id="return-date">—</span></div><div class="summary-row summary-total" aria-live="polite" aria-atomic="true"><span>Estimated total</span><strong id="estimated-total">—</strong></div><p class="small-note">Sample equipment-only rate. Return at the same time of day as collection. No payment is collected.</p></aside>
+      <div id="form-status" class="form-status" role="status" tabindex="-1" hidden><h2>Your request is ready.</h2><p id="confirmation-text"></p><p>Not sent. No payment taken.</p><button class="button" type="button" id="new-booking">New request</button></div>
+      <noscript><p>Enable JavaScript to check your details and calculate the rental cost.</p></noscript></div>
+
     </div>
   </main>
   <footer class="site-footer">
-    <div class="footer-top">
-      <div><a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true"></span>FocusRent</a><p>Cinema cameras. Precision optics.<br>Jakarta, Indonesia · Since 2014</p></div>
-      <nav class="footer-links" aria-label="Footer navigation"><a href="catalogue.html">Catalogue</a><a href="about.html">About us</a><a href="terms.html">Terms & conditions</a><a href="booking.html">Book equipment</a></nav>
-    </div>
-    <div class="footer-bottom"><span>© 2026 FocusRent</span><span>Student demonstration · No real reservations or payments</span><span>Made for the moving image.</span></div>
+    <a class="logo" href="index.html">FocusRent</a>
+    <nav class="footer-links" aria-label="Footer navigation"><a href="catalogue.html">Catalogue</a><a href="booking.html">Booking</a><a href="about.html">About</a><a href="terms.html">Rental terms</a></nav>
+    <span class="copyright">&copy; 2026 FocusRent</span>
   </footer>
 </body>
 </html>
