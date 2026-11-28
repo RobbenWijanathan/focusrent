@@ -114,3 +114,4 @@ User-supplied Kick Game screenshot informed the search control, rectangular butt
 assets/images/search.svg is an original magnifying-glass icon drawn for this project.
 The About page reuses the credited local Blackmagic Design, ARRI ALEXA 35, and Cooke SP3 photographs. Images illustrate filmmaking and rental equipment; they do not depict FocusRent staff or facilities.
 FAQ answers summarize the existing demonstration rental policies. All rental limits and fees remain fictional sample policies.
+assets/images/favicon.svg is an original FR. monogram using the logo's Arial/Helvetica lettering, black type, and #d71920 red dot. Rental policies are grouped by booking requirements, rental period and returns, equipment care, and liability and legal terms.
