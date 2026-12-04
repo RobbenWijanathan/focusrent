@@ -67,17 +67,17 @@
       <div class="booking-form-panel"><form id="booking-form" novalidate>
         <section class="form-section"><h2>Equipment &amp; dates</h2><div class="form-grid">
           <div class="field field-wide"><label for="equipment">Equipment</label><select id="equipment" name="equipment" aria-required="true" aria-describedby="equipment-error"><option value="">Select equipment</option></select><p class="error" id="equipment-error"></p></div>
-          <div class="field"><label for="rental-date">Rental date</label><input type="date" id="rental-date" name="rentalDate" aria-required="true" aria-describedby="rental-date-help rental-date-error"><p class="field-help" id="rental-date-help">Jakarta time (WIB).</p><p class="error" id="rental-date-error"></p></div>
-          <div class="field"><label for="duration">Duration (days)</label><input type="number" id="duration" name="duration" min="1" max="30" step="1" value="1" inputmode="numeric" aria-required="true" aria-describedby="duration-help duration-error"><p class="field-help" id="duration-help">1-30 days, 24 hours each.</p><p class="error" id="duration-error"></p></div>
+          <div class="field"><label for="rental-date">Rental date</label><input type="date" id="rental-date" name="rentalDate" aria-required="true" aria-describedby="rental-date-error"><p class="error" id="rental-date-error"></p></div>
+          <div class="field"><label for="duration">Duration (days)</label><input type="number" id="duration" name="duration" min="1" max="30" step="1" value="1" inputmode="numeric" aria-required="true" aria-describedby="duration-help duration-error"><p class="field-help" id="duration-help">1-30 days.</p><p class="error" id="duration-error"></p></div>
         </div></section>
         <section class="form-section"><h2>Your details</h2><div class="form-grid">
           <div class="field"><label for="full-name">Full name</label><input type="text" id="full-name" name="fullName" autocomplete="name" maxlength="100" placeholder="Name on your ID" aria-required="true" aria-describedby="full-name-error"><p class="error" id="full-name-error"></p></div>
-          <div class="field"><label for="phone">Phone number</label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="numeric" maxlength="20" placeholder="081234567890" aria-required="true" aria-describedby="phone-help phone-error"><p class="field-help" id="phone-help">10-15 digits. No spaces or +.</p><p class="error" id="phone-error"></p></div>
+          <div class="field"><label for="phone">Phone number</label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="numeric" maxlength="20" placeholder="081234567890" aria-required="true" aria-describedby="phone-help phone-error"><p class="field-help" id="phone-help">10-15 digits.</p><p class="error" id="phone-error"></p></div>
         </div></section>
         <div class="form-section"><div class="check-row"><input type="checkbox" id="terms" name="terms" aria-required="true" aria-describedby="terms-error"><label for="terms">I agree to the <a href="terms.html" target="_blank" rel="noopener" aria-label="Terms and Conditions (opens in a new tab)">Terms &amp; Conditions</a>.</label></div><p class="error" id="terms-error"></p><button type="submit" class="button button-accent submit-button">Review reservation</button></div>
       </form>
       <div id="form-status" class="form-status" role="status" tabindex="-1" hidden><h2>Your request is ready.</h2><p id="confirmation-text"></p><p>Not sent. No payment taken.</p><button class="button" type="button" id="new-booking">New request</button></div>
-      <noscript><p>Enable JavaScript to check your details and calculate the rental cost.</p></noscript></div>
+      <noscript><p>Enable JavaScript to use the booking form.</p></noscript></div>
       <aside class="estimate" aria-labelledby="estimate-title">
         <h2 id="estimate-title">Rental estimate</h2>
         <div id="estimate-empty" class="estimate-empty"><img src="assets/camera-detail.webp" alt="Cinema camera controls"><p>Select equipment to see your estimate.</p></div><img id="estimate-image" class="estimate-image" alt="" hidden><h3 id="estimate-name" hidden></h3>
