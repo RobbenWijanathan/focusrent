@@ -70,7 +70,6 @@ input::placeholder { color: var(--muted); opacity: 1; }
 .hero-content { display: flex; flex-direction: column; justify-content: center; align-items: start; padding: 40px 36px 40px 0; }
 .hero h1 { font-size: clamp(40px, 3.8vw, 56px); line-height: 1.03; margin-bottom: 20px; }
 .hero h1 span { color: #f13940; }
-.hero p { max-width: 340px; margin-bottom: 24px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .hero-photo { height: 100%; min-width: 0; object-fit: cover; object-position: center; }
 .home-equipment { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 28px; padding-block: 32px; }
@@ -90,14 +89,12 @@ input::placeholder { color: var(--muted); opacity: 1; }
 .category-tile { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 140px; align-items: center; height: 116px; background: var(--surface); overflow: hidden; }
 .category-tile > img { grid-column: 2; grid-row: 1; height: 104px; object-fit: contain; padding: 8px 18px; mix-blend-mode: multiply; }
 .category-copy { grid-column: 1; grid-row: 1; padding: 20px; }
-.category-copy h3 { font-size: 24px; margin-bottom: 8px; }
-.category-copy > span { font-size: 14px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
-.category-tile:hover .category-copy > span { color: var(--accent); }
+.category-copy h3 { font-size: 24px; }
+.category-tile:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 .tile-cinema { display: block; grid-row: span 3; height: 100%; color: #ffffff; background: var(--ink); }
 .tile-cinema > img { height: 100%; object-fit: cover; padding: 0; filter: brightness(.65); mix-blend-mode: normal; }
 .tile-cinema .category-copy { position: absolute; left: 0; right: 0; bottom: 0; padding: 28px; }
 .tile-cinema .category-copy h3 { font-size: 34px; }
-.tile-cinema:hover .category-copy > span { color: #ffffff; }
 .brand-links { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px 24px; padding-block: 22px; border-block: 1px solid var(--line); }
 .brand-links a { font-size: 18px; font-weight: 700; text-transform: uppercase; }
 .brand-links a:hover { color: var(--accent); }
@@ -248,7 +245,6 @@ select { appearance: none; border-radius: 0; background-image: linear-gradient(4
   .hero-photo { order: -1; height: 220px; }
   .hero-content { padding: 26px 0 30px; }
   .hero h1 { font-size: clamp(36px, 7vw, 46px); margin-bottom: 16px; }
-  .hero p { max-width: 100%; margin-bottom: 20px; }
   .hero-actions { gap: 10px; }
   .hero-actions .button { padding-inline: 14px; }
   .home-equipment { padding-block: 26px; }
@@ -266,7 +262,6 @@ select { appearance: none; border-radius: 0; background-image: linear-gradient(4
   .tile-cinema > img { object-fit: cover; padding: 0; height: 120px; }
   .category-copy, .tile-cinema .category-copy { position: static; padding: 16px; }
   .category-copy h3, .tile-cinema .category-copy h3 { font-size: 22px; }
-  .tile-cinema:hover .category-copy > span { color: var(--accent); }
   .brand-links { justify-content: start; gap: 16px 24px; }
   .brand-links a { font-size: 16px; }
   .home-about { grid-template-columns: 1fr; gap: 18px; padding-block: 26px; }
