@@ -1,19 +1,18 @@
-// Sample rental prices. Product specifications and image sources are in references.txt.
 const products = [
-  { id: 'alexa-35', name: 'ARRI ALEXA 35', brand: 'ARRI', category: 'cinema', image: 'alexa-35.webp', price: 7000000, description: 'Super 35 body with ARRI REVEAL color science.', specs: ['4.6K Super 35', '17 stops', 'LPL mount'] },
-  { id: 'canon-c50', name: 'Canon EOS C50', brand: 'Canon', category: 'cinema', image: 'canon-c50.webp', price: 550000, description: 'Compact full-frame body with internal RAW recording.', specs: ['7K RAW up to 60p', 'Full frame', 'RF mount'] },
-  { id: 'burano', name: 'Sony BURANO', brand: 'Sony', category: 'cinema', image: 'burano.webp', price: 3500000, description: 'Built-in stabilization and electronic variable ND.', specs: ['8.6K full frame', '16 stops', 'PL / E mount'] },
   { id: 'fx6', name: 'Sony FX6', brand: 'Sony', category: 'cinema', image: 'fx6.webp', price: 1000000, description: 'Lightweight body with variable ND for location work.', specs: ['4K up to 120 fps', 'Full frame', 'E mount'] },
-  { id: 'fx3a', name: 'Sony FX3A', brand: 'Sony', category: 'cinema', image: 'fx3a.webp', price: 650000, description: 'Active cooling in a small body. Handy for tight spaces.', specs: ['4K up to 120 fps', 'Full frame', 'E mount'] },
   { id: 'pocket-6k-pro', name: 'Blackmagic Pocket 6K Pro', brand: 'Blackmagic Design', category: 'cinema', image: 'pocket-6k-pro.webp', price: 700000, description: 'Built-in ND filters and a bright, tilting screen.', specs: ['6K up to 50 fps', '13 stops', 'EF mount'] },
+  { id: 'canon-c50', name: 'Canon EOS C50', brand: 'Canon', category: 'cinema', image: 'canon-c50.webp', price: 550000, description: 'Compact full-frame body with internal RAW recording.', specs: ['7K RAW up to 60p', 'Full frame', 'RF mount'] },
+  { id: 'alexa-35', name: 'ARRI ALEXA 35', brand: 'ARRI', category: 'cinema', image: 'alexa-35.webp', price: 7000000, description: 'Super 35 body with ARRI REVEAL color science.', specs: ['4.6K Super 35', '17 stops', 'LPL mount'] },
+  { id: 'fx3a', name: 'Sony FX3A', brand: 'Sony', category: 'cinema', image: 'fx3a.webp', price: 650000, description: 'Active cooling in a small body. Handy for tight spaces.', specs: ['4K up to 120 fps', 'Full frame', 'E mount'] },
+  { id: 'burano', name: 'Sony BURANO', brand: 'Sony', category: 'cinema', image: 'burano.webp', price: 3500000, description: 'Built-in stabilization and electronic variable ND.', specs: ['8.6K full frame', '16 stops', 'PL / E mount'] },
+  { id: 'pocket-4k', name: 'Blackmagic Pocket 4K', brand: 'Blackmagic Design', category: 'cinema', image: 'pocket-4k.webp', price: 400000, description: 'A small digital film body for lightweight rigs.', specs: ['DCI 4K up to 60 fps', '4/3 sensor', 'MFT mount'] },
   { id: 'pocket-6k-g2', name: 'Blackmagic Pocket 6K G2', brand: 'Blackmagic Design', category: 'cinema', image: 'pocket-6k-g2.webp', price: 550000, description: 'Blackmagic RAW with a tilting five-inch screen.', specs: ['6K up to 50 fps', '13 stops', 'EF mount'] },
-  { id: 'gopro-13', name: 'GoPro HERO13 Black', brand: 'GoPro', category: 'digital', image: 'gopro-13.webp', price: 350000, description: 'Stabilized point-of-view footage in a pocket-sized body.', specs: ['5.3K up to 60 fps', '4K up to 120 fps', 'HyperSmooth 6.0'] },
+  { id: 'zeiss-cp3', name: 'ZEISS CP.3 XD 18mm', brand: 'Zeiss', category: 'lens', image: 'zeiss-cp3.webp', price: 650000, description: 'Manual-focus wide prime with lens data output.', specs: ['18mm · T2.9', 'Full-frame coverage', 'PL mount'] },
+  { id: 'canon-sumire', name: 'Canon Sumire 24mm', brand: 'Canon', category: 'lens', image: 'canon-sumire.webp', price: 700000, description: 'A warm, gentle rendering, especially wide open.', specs: ['24mm · T1.5', 'Full-frame coverage', 'PL mount'] },
   { id: 'vespid', name: 'DZOFilm VESPID prime set', brand: 'DZOFilm', category: 'lens', image: 'vespid.webp', price: 1800000, description: 'Matched primes: 25, 35, 50, 75, 100, and 125mm.', specs: ['6 lenses · T2.1', 'Full-frame coverage', 'PL mount'] },
   { id: 'cooke-sp3', name: 'Cooke SP3 prime set', brand: 'Cooke', category: 'lens', image: 'cooke-sp3.webp', price: 2500000, description: 'Matched primes: 25, 32, 50, 75, and 100mm.', specs: ['5 lenses · T2.4', 'Full-frame coverage', 'E mount'] },
-  { id: 'canon-sumire', name: 'Canon Sumire 24mm', brand: 'Canon', category: 'lens', image: 'canon-sumire.webp', price: 700000, description: 'A warm, gentle rendering, especially wide open.', specs: ['24mm · T1.5', 'Full-frame coverage', 'PL mount'] },
-  { id: 'zeiss-cp3', name: 'ZEISS CP.3 XD 18mm', brand: 'Zeiss', category: 'lens', image: 'zeiss-cp3.webp', price: 650000, description: 'Manual-focus wide prime with lens data output.', specs: ['18mm · T2.9', 'Full-frame coverage', 'PL mount'] },
-  { id: 'insta-x5', name: 'Insta360 X5', brand: 'Insta360', category: 'digital', image: 'insta-x5.webp', price: 400000, description: 'Shoot in 360 degrees. Choose the frame later.', specs: ['8K 360° up to 30 fps', 'Dual 1/1.28-inch sensors', 'FlowState stabilization'] },
-  { id: 'pocket-4k', name: 'Blackmagic Pocket 4K', brand: 'Blackmagic Design', category: 'cinema', image: 'pocket-4k.webp', price: 400000, description: 'A small digital film body for lightweight rigs.', specs: ['DCI 4K up to 60 fps', '4/3 sensor', 'MFT mount'] }
+  { id: 'gopro-13', name: 'GoPro HERO13 Black', brand: 'GoPro', category: 'digital', image: 'gopro-13.webp', price: 350000, description: 'Stabilized point-of-view footage in a pocket-sized body.', specs: ['5.3K up to 60 fps', '4K up to 120 fps', 'HyperSmooth 6.0'] },
+  { id: 'insta-x5', name: 'Insta360 X5', brand: 'Insta360', category: 'digital', image: 'insta-x5.webp', price: 400000, description: 'Shoot in 360 degrees. Choose the frame later.', specs: ['8K 360° up to 30 fps', 'Dual 1/1.28-inch sensors', 'FlowState stabilization'] }
 ];
 
 function rupiah(value) {
@@ -24,7 +23,6 @@ function findProduct(id) {
   return products.find(function (product) { return product.id === id; });
 }
 
-// Use Jakarta's calendar date, even when the visitor is in another time zone.
 function todayInJakarta() {
   const parts = new Intl.DateTimeFormat('en-GB', {
     timeZone: 'Asia/Jakarta', year: 'numeric', month: '2-digit', day: '2-digit'
@@ -95,11 +93,11 @@ document.addEventListener('DOMContentLoaded', function () {
 
   const featured = document.getElementById('featured-products');
   if (featured) {
-    ['alexa-35', 'canon-c50', 'fx6', 'zeiss-cp3'].forEach(function (id) {
+    ['fx6', 'zeiss-cp3', 'alexa-35', 'canon-c50'].forEach(function (id) {
       const product = findProduct(id);
       featured.innerHTML += `<a class="featured-product" href="booking.html?equipment=${product.id}" aria-label="Book ${product.name}">
         <div class="featured-image"><img src="assets/${product.image}" alt="${product.name}" loading="lazy"></div>
-        <h3>${product.name}</h3><p class="rate">${rupiah(product.price)} <span>/ day</span></p></a>`;
+        <div class="featured-info"><h3>${product.name}</h3><p class="rate">${rupiah(product.price)} <span>/ day</span></p></div></a>`;
     });
   }
 
@@ -173,7 +171,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const duration = document.getElementById('duration');
     const rentalDate = document.getElementById('rental-date');
     const status = document.getElementById('form-status');
-    const fieldIds = ['full-name', 'phone', 'equipment', 'rental-date', 'duration', 'terms'];
+    const fieldIds = ['equipment', 'rental-date', 'duration', 'full-name', 'phone', 'terms'];
     let submitted = false;
 
     products.forEach(function (product) {
@@ -217,7 +215,6 @@ document.addEventListener('DOMContentLoaded', function () {
       document.getElementById('return-date').textContent = returnDate;
     }
 
-    // Six explicit validation rules; no regular expressions or native validity checks.
     function validateField(id) {
       const field = document.getElementById(id);
       let message = '';

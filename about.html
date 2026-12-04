@@ -13,90 +13,101 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="service-bar">
-      <span>Jakarta &middot; Since 2014</span>
-      <span>24-hour rentals</span>
-      <a href="about.html#zero-dust">Zero Dust Protocol</a>
-    </div>
-    <div class="masthead">
+    <div class="header-inner container">
       <a class="logo" href="index.html" aria-label="FocusRent home">FocusRent</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu +</button>
+      <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="booking.html">Booking</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="terms.html">Rental terms</a>
+        <details class="equipment-menu" id="equipment-menu">
+          <summary>Equipment</summary>
+          <div class="mega-menu">
+            <div>
+              <h2>By category</h2>
+              <a href="catalogue.html?category=cinema">Cinema cameras</a>
+              <a href="catalogue.html?category=digital">Digital cameras</a>
+              <a href="catalogue.html?category=lens">Lenses</a>
+              <a href="catalogue.html?category=lens&amp;q=set">Lens sets</a>
+            </div>
+            <div>
+              <h2>By brand</h2>
+              <div class="menu-brands">
+                <a href="catalogue.html?brand=ARRI">ARRI</a>
+                <a href="catalogue.html?brand=Sony">Sony</a>
+                <a href="catalogue.html?brand=Canon">Canon</a>
+                <a href="catalogue.html?brand=Blackmagic%20Design">Blackmagic Design</a>
+                <a href="catalogue.html?brand=Zeiss">Zeiss</a>
+                <a href="catalogue.html?brand=Cooke">Cooke</a>
+                <a href="catalogue.html?brand=GoPro">GoPro</a>
+                <a href="catalogue.html?brand=Insta360">Insta360</a>
+              </div>
+            </div>
+            <a class="menu-feature" href="booking.html?equipment=alexa-35">
+              <img src="assets/alexa-35.webp" alt="ARRI ALEXA 35">
+              <span>Rent the ARRI ALEXA 35</span>
+            </a>
+          </div>
+        </details>
+      </nav>
       <form class="header-search" role="search" action="catalogue.html" method="get">
         <img class="search-icon" src="assets/search.svg" width="20" height="20" alt="" aria-hidden="true">
         <input id="search" type="search" name="q" aria-label="Search equipment" placeholder="Search equipment">
-        <button type="submit">Search <span aria-hidden="true">&#8594;</span></button>
+        <button type="submit">Search</button>
       </form>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu +</button>
     </div>
-    <nav class="site-nav" id="main-nav" aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a href="catalogue.html">Catalogue</a>
-      <details class="equipment-menu" id="equipment-menu">
-        <summary>Equipment</summary>
-        <div class="mega-menu">
-          <div>
-            <h2>By category</h2>
-            <a href="catalogue.html?category=cinema">Cinema cameras</a>
-            <a href="catalogue.html?category=digital">Digital cameras</a>
-            <a href="catalogue.html?category=lens">Lenses</a>
-            <a href="catalogue.html?category=lens&amp;q=set">Lens sets</a>
-          </div>
-          <div>
-            <h2>By brand</h2>
-            <div class="menu-brands">
-              <a href="catalogue.html?brand=ARRI">ARRI</a>
-              <a href="catalogue.html?brand=Sony">Sony</a>
-              <a href="catalogue.html?brand=Canon">Canon</a>
-              <a href="catalogue.html?brand=Blackmagic%20Design">Blackmagic Design</a>
-              <a href="catalogue.html?brand=Zeiss">Zeiss</a>
-              <a href="catalogue.html?brand=Cooke">Cooke</a>
-              <a href="catalogue.html?brand=GoPro">GoPro</a>
-              <a href="catalogue.html?brand=Insta360">Insta360</a>
-            </div>
-          </div>
-          <a class="menu-feature" href="booking.html?equipment=alexa-35">
-            <img src="assets/alexa-35.webp" alt="ARRI ALEXA 35">
-            <span>ARRI ALEXA 35 <span aria-hidden="true">&#8599;</span></span>
-          </a>
-        </div>
-      </details>
-      <a href="about.html" aria-current="page">About</a>
-      <a href="terms.html">Rental terms</a>
-    </nav>
   </header>
   <main id="main">
-    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">About</span></nav>
-    <section class="page-heading"><h1>About FocusRent</h1></section>
-    <section class="about-intro">
-      <img class="photo-edge" src="assets/camera-detail.webp" alt="Close-up of cinema camera controls" width="453" height="453">
+    <nav class="breadcrumb container" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">About</span></nav>
+    <section class="about-heading container">
+      <h1>About<br> FocusRent</h1>
       <div>
         <p>Founded in Jakarta in 2014, FocusRent rents cinema cameras and precision lenses to professional filmmakers and visual storytellers.</p>
         <p>Our aim is simple: dependable gear, clear rates, and more time for the shoot.</p>
-        <a class="button button-dark" href="catalogue.html">Explore equipment <span aria-hidden="true">&#8594;</span></a>
       </div>
     </section>
-    <section class="about-story" aria-label="Our service and equipment care">
-      <div>
-        <p>We keep rentals straightforward: clear daily rates, useful specifications, and equipment that's ready for the shoot. Whether you're working on a short film, commercial, or documentary, our aim is to help you find the right gear and spend more time creating.</p>
-        <img class="care-photo photo-edge" src="assets/lens-care.webp" alt="A lens being cleaned with a soft brush" loading="lazy">
-        <p id="zero-dust">Every rental goes through our <strong>Zero Dust Protocol</strong>. We inspect the equipment, carefully clean the sensors and optics, test the main functions, and pack everything securely. At collection, we check the kit together so you know what's included and how it should be returned.</p>
-      </div>
-      <img class="equipment-photo photo-edge" src="assets/camera-collection.webp" alt="Film cameras and lenses arranged together" loading="lazy">
-    </section>
-    <div class="about-banner">
-      <img src="assets/lens-banner.webp" alt="" loading="lazy">
-      <p>Jakarta<br>Since 2014</p>
-      <p>Zero Dust Protocol<br>24-hour rentals</p>
+    <div class="about-gallery container">
+      <img src="assets/camera-collection.webp" alt="Film cameras and lenses arranged together" fetchpriority="high">
+      <img src="assets/camera-detail.webp" alt="Close-up of cinema camera controls">
     </div>
+    <section class="protocol" id="zero-dust" aria-labelledby="protocol-title">
+      <div class="protocol-layout container">
+        <div>
+          <h2 id="protocol-title">Zero Dust<br>Protocol</h2>
+          <p>Every rental is inspected, cleaned, tested, and packed securely. We carefully clean the sensors and optics, then check the main functions.</p>
+          <p>At collection, we check the kit together so you know what's included and how it should be returned.</p>
+        </div>
+        <img src="assets/lens-care.webp" alt="A lens being cleaned with a soft brush" loading="lazy">
+      </div>
+    </section>
+    <section class="about-service container">
+      <img src="assets/lens-banner.webp" alt="A collection of cinema lenses" loading="lazy">
+      <div>
+        <h2>More time for the shoot.</h2>
+        <p>We keep rentals straightforward: clear daily rates, useful specifications, and equipment that's ready for the shoot. Whether you're working on a short film, commercial, or documentary, our aim is to help you find the right gear and spend more time creating.</p>
+        <a class="button button-dark" href="catalogue.html">Explore equipment</a>
+      </div>
+    </section>
   </main>
   <footer class="site-footer">
-    <a class="logo" href="index.html">FocusRent</a>
-    <nav class="footer-links" aria-label="Footer navigation">
-      <a href="catalogue.html">Catalogue</a>
-      <a href="booking.html">Booking</a>
-      <a href="about.html" aria-current="page">About</a>
-      <a href="terms.html">Rental terms</a>
-    </nav>
-    <span class="copyright">&copy; 2026 FocusRent</span>
+    <div class="footer-main container">
+      <div>
+        <a class="logo" href="index.html">FocusRent</a>
+        <p>Jakarta &middot; Since 2014</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+          <a href="catalogue.html">Catalogue</a>
+          <a href="booking.html">Booking</a>
+          <a href="about.html" aria-current="page">About</a>
+          <a href="terms.html">Rental terms</a>
+      </nav>
+    </div>
+    <div class="footer-bottom container">
+      <div class="footer-service"><span>24-hour rentals</span><a href="about.html#zero-dust">Zero Dust Protocol</a></div>
+      <span>&copy; 2026 FocusRent</span>
+    </div>
   </footer>
 </body>
 </html>

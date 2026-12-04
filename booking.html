@@ -13,90 +13,95 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="service-bar">
-      <span>Jakarta &middot; Since 2014</span>
-      <span>24-hour rentals</span>
-      <a href="about.html#zero-dust">Zero Dust Protocol</a>
-    </div>
-    <div class="masthead">
+    <div class="header-inner container">
       <a class="logo" href="index.html" aria-label="FocusRent home">FocusRent</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu +</button>
+      <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="booking.html" aria-current="page">Booking</a>
+        <a href="about.html">About</a>
+        <a href="terms.html">Rental terms</a>
+        <details class="equipment-menu" id="equipment-menu">
+          <summary>Equipment</summary>
+          <div class="mega-menu">
+            <div>
+              <h2>By category</h2>
+              <a href="catalogue.html?category=cinema">Cinema cameras</a>
+              <a href="catalogue.html?category=digital">Digital cameras</a>
+              <a href="catalogue.html?category=lens">Lenses</a>
+              <a href="catalogue.html?category=lens&amp;q=set">Lens sets</a>
+            </div>
+            <div>
+              <h2>By brand</h2>
+              <div class="menu-brands">
+                <a href="catalogue.html?brand=ARRI">ARRI</a>
+                <a href="catalogue.html?brand=Sony">Sony</a>
+                <a href="catalogue.html?brand=Canon">Canon</a>
+                <a href="catalogue.html?brand=Blackmagic%20Design">Blackmagic Design</a>
+                <a href="catalogue.html?brand=Zeiss">Zeiss</a>
+                <a href="catalogue.html?brand=Cooke">Cooke</a>
+                <a href="catalogue.html?brand=GoPro">GoPro</a>
+                <a href="catalogue.html?brand=Insta360">Insta360</a>
+              </div>
+            </div>
+            <a class="menu-feature" href="booking.html?equipment=alexa-35">
+              <img src="assets/alexa-35.webp" alt="ARRI ALEXA 35">
+              <span>Rent the ARRI ALEXA 35</span>
+            </a>
+          </div>
+        </details>
+      </nav>
       <form class="header-search" role="search" action="catalogue.html" method="get">
         <img class="search-icon" src="assets/search.svg" width="20" height="20" alt="" aria-hidden="true">
         <input id="search" type="search" name="q" aria-label="Search equipment" placeholder="Search equipment">
-        <button type="submit">Search <span aria-hidden="true">&#8594;</span></button>
+        <button type="submit">Search</button>
       </form>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu +</button>
     </div>
-    <nav class="site-nav" id="main-nav" aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a href="catalogue.html">Catalogue</a>
-      <details class="equipment-menu" id="equipment-menu">
-        <summary>Equipment</summary>
-        <div class="mega-menu">
-          <div>
-            <h2>By category</h2>
-            <a href="catalogue.html?category=cinema">Cinema cameras</a>
-            <a href="catalogue.html?category=digital">Digital cameras</a>
-            <a href="catalogue.html?category=lens">Lenses</a>
-            <a href="catalogue.html?category=lens&amp;q=set">Lens sets</a>
-          </div>
-          <div>
-            <h2>By brand</h2>
-            <div class="menu-brands">
-              <a href="catalogue.html?brand=ARRI">ARRI</a>
-              <a href="catalogue.html?brand=Sony">Sony</a>
-              <a href="catalogue.html?brand=Canon">Canon</a>
-              <a href="catalogue.html?brand=Blackmagic%20Design">Blackmagic Design</a>
-              <a href="catalogue.html?brand=Zeiss">Zeiss</a>
-              <a href="catalogue.html?brand=Cooke">Cooke</a>
-              <a href="catalogue.html?brand=GoPro">GoPro</a>
-              <a href="catalogue.html?brand=Insta360">Insta360</a>
-            </div>
-          </div>
-          <a class="menu-feature" href="booking.html?equipment=alexa-35">
-            <img src="assets/alexa-35.webp" alt="ARRI ALEXA 35">
-            <span>ARRI ALEXA 35 <span aria-hidden="true">&#8599;</span></span>
-          </a>
-        </div>
-      </details>
-      <a href="about.html">About</a>
-      <a href="terms.html">Rental terms</a>
-    </nav>
   </header>
   <main id="main">
-    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="catalogue.html">Catalogue</a><span aria-hidden="true">/</span><span id="booking-product" aria-current="page">Booking</span></nav>
-    <section class="page-heading"><h1>Book equipment</h1></section>
-    <div class="booking-layout">
-      <aside class="estimate" aria-label="Rental estimate">
-        <div id="estimate-empty" class="estimate-empty"><img src="assets/camera-detail.webp" alt="Cinema camera controls"><p>Select equipment to see your estimate.</p></div><img id="estimate-image" class="estimate-image" alt="" hidden><h2 id="estimate-name" hidden></h2>
-        <div class="summary-row"><span>Daily rate</span><span id="daily-rate">-</span></div><div class="summary-row"><span>Duration</span><span id="summary-duration">1 day</span></div><div class="summary-row"><span>Rental date</span><span id="summary-date">Select a date</span></div><div class="summary-row"><span>Return date</span><span id="return-date">-</span></div><div class="summary-row summary-total" aria-live="polite" aria-atomic="true"><span>Estimated total</span><strong id="estimated-total">-</strong></div><p class="small-note">Return at the collection time.</p>
-      </aside>
-      <div><form id="booking-form" novalidate>
-        <section class="form-section"><h2>Your details</h2><div class="form-grid">
-          <div class="field"><label for="full-name">Full name</label><input type="text" id="full-name" name="fullName" autocomplete="name" maxlength="100" placeholder="Name on your ID" aria-required="true" aria-describedby="full-name-error"><p class="error" id="full-name-error"></p></div>
-          <div class="field"><label for="phone">Phone number</label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="numeric" maxlength="20" placeholder="081234567890" aria-required="true" aria-describedby="phone-help phone-error"><p class="field-help" id="phone-help">10-15 digits. No spaces or +.</p><p class="error" id="phone-error"></p></div>
-        </div></section>
+    <nav class="breadcrumb container" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="catalogue.html">Catalogue</a><span aria-hidden="true">/</span><span id="booking-product" aria-current="page">Booking</span></nav>
+    <section class="page-heading container"><h1>Book equipment</h1></section>
+    <div class="booking-layout container">
+
+      <div class="booking-form-panel"><form id="booking-form" novalidate>
         <section class="form-section"><h2>Equipment &amp; dates</h2><div class="form-grid">
           <div class="field field-wide"><label for="equipment">Equipment</label><select id="equipment" name="equipment" aria-required="true" aria-describedby="equipment-error"><option value="">Select equipment</option></select><p class="error" id="equipment-error"></p></div>
           <div class="field"><label for="rental-date">Rental date</label><input type="date" id="rental-date" name="rentalDate" aria-required="true" aria-describedby="rental-date-help rental-date-error"><p class="field-help" id="rental-date-help">Jakarta time (WIB).</p><p class="error" id="rental-date-error"></p></div>
           <div class="field"><label for="duration">Duration (days)</label><input type="number" id="duration" name="duration" min="1" max="30" step="1" value="1" inputmode="numeric" aria-required="true" aria-describedby="duration-help duration-error"><p class="field-help" id="duration-help">1-30 days, 24 hours each.</p><p class="error" id="duration-error"></p></div>
         </div></section>
-        <div class="form-section"><div class="check-row"><input type="checkbox" id="terms" name="terms" aria-required="true" aria-describedby="terms-error"><label for="terms">I agree to the <a href="terms.html" target="_blank" rel="noopener" aria-label="Terms and Conditions (opens in a new tab)">Terms &amp; Conditions</a>.</label></div><p class="error" id="terms-error"></p><button type="submit" class="button button-dark submit-button">Review reservation</button></div>
+        <section class="form-section"><h2>Your details</h2><div class="form-grid">
+          <div class="field"><label for="full-name">Full name</label><input type="text" id="full-name" name="fullName" autocomplete="name" maxlength="100" placeholder="Name on your ID" aria-required="true" aria-describedby="full-name-error"><p class="error" id="full-name-error"></p></div>
+          <div class="field"><label for="phone">Phone number</label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="numeric" maxlength="20" placeholder="081234567890" aria-required="true" aria-describedby="phone-help phone-error"><p class="field-help" id="phone-help">10-15 digits. No spaces or +.</p><p class="error" id="phone-error"></p></div>
+        </div></section>
+        <div class="form-section"><div class="check-row"><input type="checkbox" id="terms" name="terms" aria-required="true" aria-describedby="terms-error"><label for="terms">I agree to the <a href="terms.html" target="_blank" rel="noopener" aria-label="Terms and Conditions (opens in a new tab)">Terms &amp; Conditions</a>.</label></div><p class="error" id="terms-error"></p><button type="submit" class="button button-accent submit-button">Review reservation</button></div>
       </form>
       <div id="form-status" class="form-status" role="status" tabindex="-1" hidden><h2>Your request is ready.</h2><p id="confirmation-text"></p><p>Not sent. No payment taken.</p><button class="button" type="button" id="new-booking">New request</button></div>
       <noscript><p>Enable JavaScript to check your details and calculate the rental cost.</p></noscript></div>
-
+      <aside class="estimate" aria-labelledby="estimate-title">
+        <h2 id="estimate-title">Rental estimate</h2>
+        <div id="estimate-empty" class="estimate-empty"><img src="assets/camera-detail.webp" alt="Cinema camera controls"><p>Select equipment to see your estimate.</p></div><img id="estimate-image" class="estimate-image" alt="" hidden><h3 id="estimate-name" hidden></h3>
+        <div class="summary-row"><span>Daily rate</span><span id="daily-rate">-</span></div><div class="summary-row"><span>Duration</span><span id="summary-duration">1 day</span></div><div class="summary-row"><span>Rental date</span><span id="summary-date">Select a date</span></div><div class="summary-row"><span>Return date</span><span id="return-date">-</span></div><div class="summary-row summary-total" aria-live="polite" aria-atomic="true"><span>Estimated total</span><strong id="estimated-total">-</strong></div><p class="small-note">Return at the collection time.</p>
+      </aside>
     </div>
   </main>
   <footer class="site-footer">
-    <a class="logo" href="index.html">FocusRent</a>
-    <nav class="footer-links" aria-label="Footer navigation">
-      <a href="catalogue.html">Catalogue</a>
-      <a href="booking.html" aria-current="page">Booking</a>
-      <a href="about.html">About</a>
-      <a href="terms.html">Rental terms</a>
-    </nav>
-    <span class="copyright">&copy; 2026 FocusRent</span>
+    <div class="footer-main container">
+      <div>
+        <a class="logo" href="index.html">FocusRent</a>
+        <p>Jakarta &middot; Since 2014</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+          <a href="catalogue.html">Catalogue</a>
+          <a href="booking.html" aria-current="page">Booking</a>
+          <a href="about.html">About</a>
+          <a href="terms.html">Rental terms</a>
+      </nav>
+    </div>
+    <div class="footer-bottom container">
+      <div class="footer-service"><span>24-hour rentals</span><a href="about.html#zero-dust">Zero Dust Protocol</a></div>
+      <span>&copy; 2026 FocusRent</span>
+    </div>
   </footer>
 </body>
 </html>

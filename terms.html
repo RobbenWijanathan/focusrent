@@ -13,103 +13,111 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="service-bar">
-      <span>Jakarta &middot; Since 2014</span>
-      <span>24-hour rentals</span>
-      <a href="about.html#zero-dust">Zero Dust Protocol</a>
-    </div>
-    <div class="masthead">
+    <div class="header-inner container">
       <a class="logo" href="index.html" aria-label="FocusRent home">FocusRent</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu +</button>
+      <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="booking.html">Booking</a>
+        <a href="about.html">About</a>
+        <a href="terms.html" aria-current="page">Rental terms</a>
+        <details class="equipment-menu" id="equipment-menu">
+          <summary>Equipment</summary>
+          <div class="mega-menu">
+            <div>
+              <h2>By category</h2>
+              <a href="catalogue.html?category=cinema">Cinema cameras</a>
+              <a href="catalogue.html?category=digital">Digital cameras</a>
+              <a href="catalogue.html?category=lens">Lenses</a>
+              <a href="catalogue.html?category=lens&amp;q=set">Lens sets</a>
+            </div>
+            <div>
+              <h2>By brand</h2>
+              <div class="menu-brands">
+                <a href="catalogue.html?brand=ARRI">ARRI</a>
+                <a href="catalogue.html?brand=Sony">Sony</a>
+                <a href="catalogue.html?brand=Canon">Canon</a>
+                <a href="catalogue.html?brand=Blackmagic%20Design">Blackmagic Design</a>
+                <a href="catalogue.html?brand=Zeiss">Zeiss</a>
+                <a href="catalogue.html?brand=Cooke">Cooke</a>
+                <a href="catalogue.html?brand=GoPro">GoPro</a>
+                <a href="catalogue.html?brand=Insta360">Insta360</a>
+              </div>
+            </div>
+            <a class="menu-feature" href="booking.html?equipment=alexa-35">
+              <img src="assets/alexa-35.webp" alt="ARRI ALEXA 35">
+              <span>Rent the ARRI ALEXA 35</span>
+            </a>
+          </div>
+        </details>
+      </nav>
       <form class="header-search" role="search" action="catalogue.html" method="get">
         <img class="search-icon" src="assets/search.svg" width="20" height="20" alt="" aria-hidden="true">
         <input id="search" type="search" name="q" aria-label="Search equipment" placeholder="Search equipment">
-        <button type="submit">Search <span aria-hidden="true">&#8594;</span></button>
+        <button type="submit">Search</button>
       </form>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu +</button>
     </div>
-    <nav class="site-nav" id="main-nav" aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a href="catalogue.html">Catalogue</a>
-      <details class="equipment-menu" id="equipment-menu">
-        <summary>Equipment</summary>
-        <div class="mega-menu">
-          <div>
-            <h2>By category</h2>
-            <a href="catalogue.html?category=cinema">Cinema cameras</a>
-            <a href="catalogue.html?category=digital">Digital cameras</a>
-            <a href="catalogue.html?category=lens">Lenses</a>
-            <a href="catalogue.html?category=lens&amp;q=set">Lens sets</a>
-          </div>
-          <div>
-            <h2>By brand</h2>
-            <div class="menu-brands">
-              <a href="catalogue.html?brand=ARRI">ARRI</a>
-              <a href="catalogue.html?brand=Sony">Sony</a>
-              <a href="catalogue.html?brand=Canon">Canon</a>
-              <a href="catalogue.html?brand=Blackmagic%20Design">Blackmagic Design</a>
-              <a href="catalogue.html?brand=Zeiss">Zeiss</a>
-              <a href="catalogue.html?brand=Cooke">Cooke</a>
-              <a href="catalogue.html?brand=GoPro">GoPro</a>
-              <a href="catalogue.html?brand=Insta360">Insta360</a>
-            </div>
-          </div>
-          <a class="menu-feature" href="booking.html?equipment=alexa-35">
-            <img src="assets/alexa-35.webp" alt="ARRI ALEXA 35">
-            <span>ARRI ALEXA 35 <span aria-hidden="true">&#8599;</span></span>
-          </a>
-        </div>
-      </details>
-      <a href="about.html">About</a>
-      <a href="terms.html" aria-current="page">Rental terms</a>
-    </nav>
   </header>
-  <main id="main" class="terms-page">
-    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Rental terms</span></nav>
-    <section class="page-heading"><h1>Rental terms</h1></section>
-    <div class="terms-content">
-      <section class="terms-section" id="rental-terms" aria-labelledby="terms-title">
-        <h2 id="terms-title">Terms</h2>
-        <div class="policy-groups">
-          <div class="policy-group">
-            <h3>Booking requirements</h3>
-            <details class="policy" id="identity" open><summary><h4>Identity</h4></summary><p>Bring an original KTP or passport matching the reservation. Company representatives need written authorization.</p></details>
-            <details class="policy" id="age"><summary><h4>Minimum age</h4></summary><p>Renters must be 18 or older and accept responsibility for the equipment.</p></details>
-            <details class="policy" id="reservation"><summary><h4>Booking confirmation</h4></summary><p>Equipment is reserved only after written confirmation. This form prepares a request; it does not secure a booking or create a payment obligation.</p></details>
-          </div>
-          <div class="policy-group">
-            <h3>Rental period &amp; returns</h3>
-            <details class="policy" id="rental-period"><summary><h4>Rental period</h4></summary><p>One day is 24 hours from collection. Choose 1-30 whole days. Arrange extensions before the return time.</p></details>
-            <details class="policy" id="late-returns"><summary><h4>Late returns</h4></summary><p>10% of the daily rate per started hour, capped at one daily rate per extra 24 hours. Contact us before a delayed return.</p></details>
-          </div>
-          <div class="policy-group">
-            <h3>Equipment care</h3>
-            <details class="policy" id="inspection"><summary><h4>Equipment checks</h4></summary><p>We inspect, clean, and test every item. Check the kit with us at collection and record existing faults. Condition is checked again on return.</p></details>
-            <details class="policy" id="care"><summary><h4>Handling &amp; storage</h4></summary><p>Follow the manufacturer's instructions. Protect against rain, sand, heat, and impact. Use caps and cases. No sub-rental, modifications, or repairs without approval. Back up and remove your media.</p></details>
-          </div>
-          <div class="policy-group">
-            <h3>Liability &amp; legal</h3>
-            <details class="policy" id="damage"><summary><h4>Damage, loss &amp; theft</h4></summary><p>Report incidents immediately and stop using damaged equipment. Renters cover documented repairs or equivalent replacement costs, excluding ordinary wear and existing defects. Charges require a written assessment. Report theft to the authorities.</p></details>
-            <details class="policy" id="legal"><summary><h4>Legal terms</h4></summary><p>Signed rentals follow Indonesian law and consumer protections. Discuss disputes in good faith before legal action.</p></details>
-          </div>
-        </div>
-      </section>
-      <section class="terms-section" id="rental-faq" aria-labelledby="faq-title">
+  <main id="main">
+    <nav class="breadcrumb container" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Rental terms</span></nav>
+    <div class="page-heading container"><h1>Rental terms</h1></div>
+    <div class="terms-layout container">
+      <nav class="terms-index" aria-label="Rental policy categories">
+        <a href="#booking-requirements">Booking requirements</a>
+        <a href="#rental-and-returns">Rental &amp; returns</a>
+        <a href="#equipment-care">Equipment care</a>
+        <a href="#liability">Liability &amp; legal</a>
+        <a href="#rental-faq">FAQ</a>
+      </nav>
+      <div class="terms-content">
+        <section class="policy-group" id="booking-requirements">
+            <h2>Booking requirements</h2>
+            <details class="policy" id="identity"><summary><h3>Identity</h3></summary><p>Bring an original KTP or passport matching the reservation. Company representatives need written authorization.</p></details>
+            <details class="policy" id="age"><summary><h3>Minimum age</h3></summary><p>Renters must be 18 or older and accept responsibility for the equipment.</p></details>
+            <details class="policy" id="reservation"><summary><h3>Booking confirmation</h3></summary><p>Equipment is reserved only after written confirmation. This form prepares a request; it does not secure a booking or create a payment obligation.</p></details>
+        </section>
+        <section class="policy-group" id="rental-and-returns">
+            <h2>Rental period &amp; returns</h2>
+            <details class="policy" id="rental-period" open><summary><h3>Rental period</h3></summary><p>One day is 24 hours from collection. Choose 1-30 whole days. Arrange extensions before the return time.</p></details>
+            <details class="policy" id="late-returns"><summary><h3>Late returns</h3></summary><p>10% of the daily rate per started hour, capped at one daily rate per extra 24 hours. Contact us before a delayed return.</p></details>
+        </section>
+        <section class="policy-group" id="equipment-care">
+            <h2>Equipment care</h2>
+            <details class="policy" id="inspection"><summary><h3>Equipment checks</h3></summary><p>We inspect, clean, and test every item. Check the kit with us at collection and record existing faults. Condition is checked again on return.</p></details>
+            <details class="policy" id="care"><summary><h3>Handling &amp; storage</h3></summary><p>Follow the manufacturer's instructions. Protect against rain, sand, heat, and impact. Use caps and cases. No sub-rental, modifications, or repairs without approval. Back up and remove your media.</p></details>
+        </section>
+        <section class="policy-group" id="liability">
+            <h2>Liability &amp; legal</h2>
+            <details class="policy" id="damage"><summary><h3>Damage, loss &amp; theft</h3></summary><p>Report incidents immediately and stop using damaged equipment. Renters cover documented repairs or equivalent replacement costs, excluding ordinary wear and existing defects. Charges require a written assessment. Report theft to the authorities.</p></details>
+            <details class="policy" id="legal"><summary><h3>Legal terms</h3></summary><p>Signed rentals follow Indonesian law and consumer protections. Discuss disputes in good faith before legal action.</p></details>
+        </section>
+      <section class="policy-group" id="rental-faq" aria-labelledby="faq-title">
         <h2 id="faq-title">FAQ</h2>
-        <details class="policy" open><summary><h3>How do I book?</h3></summary><p>Choose equipment in the <a href="catalogue.html">catalogue</a>, then complete the <a href="booking.html">booking form</a>. The form prepares your request. Availability and collection details need written confirmation.</p></details>
+        <details class="policy"><summary><h3>How do I book?</h3></summary><p>Choose equipment in the <a href="catalogue.html">catalogue</a>, then complete the <a href="booking.html">booking form</a>. The form prepares your request. Availability and collection details need written confirmation.</p></details>
         <details class="policy"><summary><h3>Is a lens included with a camera?</h3></summary><p>Camera bodies and lenses are rented separately unless listed as a set. Confirm the included accessories before collection.</p></details>
         <details class="policy"><summary><h3>Can I extend my rental?</h3></summary><p>Ask before your return time. Extensions depend on availability and need confirmation.</p></details>
       </section>
+      </div>
     </div>
   </main>
   <footer class="site-footer">
-    <a class="logo" href="index.html">FocusRent</a>
-    <nav class="footer-links" aria-label="Footer navigation">
-      <a href="catalogue.html">Catalogue</a>
-      <a href="booking.html">Booking</a>
-      <a href="about.html">About</a>
-      <a href="terms.html" aria-current="page">Rental terms</a>
-    </nav>
-    <span class="copyright">&copy; 2026 FocusRent</span>
+    <div class="footer-main container">
+      <div>
+        <a class="logo" href="index.html">FocusRent</a>
+        <p>Jakarta &middot; Since 2014</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+          <a href="catalogue.html">Catalogue</a>
+          <a href="booking.html">Booking</a>
+          <a href="about.html">About</a>
+          <a href="terms.html" aria-current="page">Rental terms</a>
+      </nav>
+    </div>
+    <div class="footer-bottom container">
+      <div class="footer-service"><span>24-hour rentals</span><a href="about.html#zero-dust">Zero Dust Protocol</a></div>
+      <span>&copy; 2026 FocusRent</span>
+    </div>
   </footer>
 </body>
 </html>

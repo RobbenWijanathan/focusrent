@@ -109,8 +109,7 @@ FocusRent - Main Screens.pdf and FocusRent Figma Screenshot.webp, supplied by th
 PDF: https://chatgpt.com/library?file_id=libfile_aa98ac47236c81919144702105adcf91&account_id=personal
 Assignment: O272-COMP6800-DX01-00(1).docx, supplied by the user.
 
-The five-page structure, white catalogue, equipment order, booking layout, About photo layout, and grouped rental policies follow the supplied Figma design.
-Intentional differences: the website uses a red Search button instead of black, solid red photo edges instead of blurred red shadows, and slightly tighter spacing. The mobile navigation and stacked layouts adapt the desktop design to small screens.
+The website preserves the Figma theme, FocusRent logo, existing image assets, content, and five pages. Its composition is intentionally substantially different: a horizontal header, split home hero, featured equipment before categories, an asymmetric category section, text brand links, sidebar catalogue filters and a three-column grid, a form-first booking page with a right-hand estimate, a new About photo sequence, and a policy index beside a single column of rental terms. The footer and mobile arrangements also differ. Catalogue and featured equipment order are intentionally changed.
 Arial/Helvetica are system fonts. No downloaded fonts, frameworks, backend, or external API calls are used.
 
 assets/search.svg and assets/favicon.svg are original icons made for this project. The favicon uses the logo's FR lettering and #d71920 dot.

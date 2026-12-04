@@ -13,86 +13,94 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="service-bar">
-      <span>Jakarta &middot; Since 2014</span>
-      <span>24-hour rentals</span>
-      <a href="about.html#zero-dust">Zero Dust Protocol</a>
-    </div>
-    <div class="masthead">
+    <div class="header-inner container">
       <a class="logo" href="index.html" aria-label="FocusRent home">FocusRent</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu +</button>
+      <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="catalogue.html" aria-current="page">Catalogue</a>
+        <a href="booking.html">Booking</a>
+        <a href="about.html">About</a>
+        <a href="terms.html">Rental terms</a>
+        <details class="equipment-menu" id="equipment-menu">
+          <summary>Equipment</summary>
+          <div class="mega-menu">
+            <div>
+              <h2>By category</h2>
+              <a href="catalogue.html?category=cinema">Cinema cameras</a>
+              <a href="catalogue.html?category=digital">Digital cameras</a>
+              <a href="catalogue.html?category=lens">Lenses</a>
+              <a href="catalogue.html?category=lens&amp;q=set">Lens sets</a>
+            </div>
+            <div>
+              <h2>By brand</h2>
+              <div class="menu-brands">
+                <a href="catalogue.html?brand=ARRI">ARRI</a>
+                <a href="catalogue.html?brand=Sony">Sony</a>
+                <a href="catalogue.html?brand=Canon">Canon</a>
+                <a href="catalogue.html?brand=Blackmagic%20Design">Blackmagic Design</a>
+                <a href="catalogue.html?brand=Zeiss">Zeiss</a>
+                <a href="catalogue.html?brand=Cooke">Cooke</a>
+                <a href="catalogue.html?brand=GoPro">GoPro</a>
+                <a href="catalogue.html?brand=Insta360">Insta360</a>
+              </div>
+            </div>
+            <a class="menu-feature" href="booking.html?equipment=alexa-35">
+              <img src="assets/alexa-35.webp" alt="ARRI ALEXA 35">
+              <span>Rent the ARRI ALEXA 35</span>
+            </a>
+          </div>
+        </details>
+      </nav>
       <form class="header-search" role="search" action="catalogue.html" method="get">
         <img class="search-icon" src="assets/search.svg" width="20" height="20" alt="" aria-hidden="true">
         <input id="search" type="search" name="q" aria-label="Search equipment" placeholder="Search equipment">
-        <button type="submit">Search <span aria-hidden="true">&#8594;</span></button>
+        <button type="submit">Search</button>
       </form>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu +</button>
     </div>
-    <nav class="site-nav" id="main-nav" aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a href="catalogue.html" aria-current="page">Catalogue</a>
-      <details class="equipment-menu" id="equipment-menu">
-        <summary>Equipment</summary>
-        <div class="mega-menu">
-          <div>
-            <h2>By category</h2>
-            <a href="catalogue.html?category=cinema">Cinema cameras</a>
-            <a href="catalogue.html?category=digital">Digital cameras</a>
-            <a href="catalogue.html?category=lens">Lenses</a>
-            <a href="catalogue.html?category=lens&amp;q=set">Lens sets</a>
-          </div>
-          <div>
-            <h2>By brand</h2>
-            <div class="menu-brands">
-              <a href="catalogue.html?brand=ARRI">ARRI</a>
-              <a href="catalogue.html?brand=Sony">Sony</a>
-              <a href="catalogue.html?brand=Canon">Canon</a>
-              <a href="catalogue.html?brand=Blackmagic%20Design">Blackmagic Design</a>
-              <a href="catalogue.html?brand=Zeiss">Zeiss</a>
-              <a href="catalogue.html?brand=Cooke">Cooke</a>
-              <a href="catalogue.html?brand=GoPro">GoPro</a>
-              <a href="catalogue.html?brand=Insta360">Insta360</a>
-            </div>
-          </div>
-          <a class="menu-feature" href="booking.html?equipment=alexa-35">
-            <img src="assets/alexa-35.webp" alt="ARRI ALEXA 35">
-            <span>ARRI ALEXA 35 <span aria-hidden="true">&#8599;</span></span>
-          </a>
-        </div>
-      </details>
-      <a href="about.html">About</a>
-      <a href="terms.html">Rental terms</a>
-    </nav>
   </header>
   <main id="main">
-    <section class="catalogue-banner"><img src="assets/catalogue-banner.webp" alt="Cameras and lenses arranged together"><h1>Catalogue</h1></section>
-    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Catalogue</span></nav>
-    <nav class="brand-shortcuts" aria-label="Browse equipment by brand">
-      <a class="brand-shortcut" href="catalogue.html?brand=ARRI"><img src="assets/alexa-35.webp" alt="" loading="lazy"><span>ARRI</span></a>
-      <a class="brand-shortcut" href="catalogue.html?brand=Sony"><img src="assets/fx3a.webp" alt="" loading="lazy"><span>Sony</span></a>
-      <a class="brand-shortcut" href="catalogue.html?brand=Canon"><img src="assets/canon-c50.webp" alt="" loading="lazy"><span>Canon</span></a>
-      <a class="brand-shortcut" href="catalogue.html?brand=Blackmagic%20Design"><img src="assets/pocket-6k-pro.webp" alt="" loading="lazy"><span>Blackmagic</span></a>
-      <a class="brand-shortcut" href="catalogue.html?brand=Zeiss"><img src="assets/zeiss-cp3.webp" alt="" loading="lazy"><span>Zeiss</span></a>
-      <a class="brand-shortcut" href="catalogue.html?brand=Cooke"><img src="assets/cooke-sp3.webp" alt="" loading="lazy"><span>Cooke</span></a>
-      <a class="brand-shortcut" href="catalogue.html?brand=GoPro"><img src="assets/gopro-13.webp" alt="" loading="lazy"><span>GoPro</span></a>
-      <a class="brand-shortcut" href="catalogue.html?brand=Insta360"><img src="assets/insta-x5.webp" alt="" loading="lazy"><span>Insta360</span></a>
-    </nav>
-    <div class="catalogue-tools">
-      <div class="filters" role="group" aria-label="Equipment category"><button type="button" class="filter-button" data-category="all" aria-pressed="true">All</button><button type="button" class="filter-button" data-category="cinema" aria-pressed="false">Cinema cameras</button><button type="button" class="filter-button" data-category="digital" aria-pressed="false">Digital cameras</button><button type="button" class="filter-button" data-category="lens" aria-pressed="false">Lenses</button></div>
-      <div class="brand-filter"><label for="brand-filter">Brand</label><select id="brand-filter"><option value="all">All brands</option></select></div>
-      <p class="catalogue-count" id="result-count" aria-live="polite" aria-atomic="true">14 items</p>
+    <nav class="breadcrumb container" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Catalogue</span></nav>
+    <div class="page-heading container"><h1>Catalogue</h1></div>
+    <div class="catalogue-layout container">
+      <aside class="catalogue-tools" aria-label="Equipment filters">
+        <h2>Categories</h2>
+        <div class="filters" role="group" aria-label="Equipment category">
+          <button type="button" class="filter-button" data-category="all" aria-pressed="true">All equipment</button>
+          <button type="button" class="filter-button" data-category="cinema" aria-pressed="false">Cinema cameras</button>
+          <button type="button" class="filter-button" data-category="lens" aria-pressed="false">Lenses</button>
+          <button type="button" class="filter-button" data-category="digital" aria-pressed="false">Digital cameras</button>
+        </div>
+        <div class="brand-filter"><label for="brand-filter">Brand</label><select id="brand-filter"><option value="all">All brands</option></select></div>
+        <button type="button" class="text-link clear-filters" id="clear-filters">Clear filters</button>
+        <img class="filter-photo" src="assets/catalogue-banner.webp" alt="Cameras and lenses arranged together" loading="lazy">
+        <p class="small-note">Bodies and lenses rented separately unless listed as a set.</p>
+      </aside>
+      <div class="catalogue-content">
+        <div class="catalogue-toolbar"><p id="result-count" aria-live="polite" aria-atomic="true">14 items</p><p>Rates per 24 hours</p></div>
+        <div class="product-grid" id="product-list"></div>
+        <div id="empty-state" class="empty-state" hidden><h2>No equipment found.</h2><p>Try another search or clear the filters.</p></div>
+        <noscript><p>Enable JavaScript to browse equipment.</p></noscript>
+      </div>
     </div>
-    <div class="catalogue-content"><div class="product-grid" id="product-list"></div><div id="empty-state" class="empty-state" hidden><h2>No equipment found.</h2><button type="button" class="button" id="clear-filters">Clear filters</button></div><noscript><p>Enable JavaScript to browse equipment.</p></noscript></div>
-    <p class="small-note catalogue-note">Rates per 24 hours. Bodies and lenses rented separately unless listed as a set.</p>
   </main>
   <footer class="site-footer">
-    <a class="logo" href="index.html">FocusRent</a>
-    <nav class="footer-links" aria-label="Footer navigation">
-      <a href="catalogue.html" aria-current="page">Catalogue</a>
-      <a href="booking.html">Booking</a>
-      <a href="about.html">About</a>
-      <a href="terms.html">Rental terms</a>
-    </nav>
-    <span class="copyright">&copy; 2026 FocusRent</span>
+    <div class="footer-main container">
+      <div>
+        <a class="logo" href="index.html">FocusRent</a>
+        <p>Jakarta &middot; Since 2014</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+          <a href="catalogue.html" aria-current="page">Catalogue</a>
+          <a href="booking.html">Booking</a>
+          <a href="about.html">About</a>
+          <a href="terms.html">Rental terms</a>
+      </nav>
+    </div>
+    <div class="footer-bottom container">
+      <div class="footer-service"><span>24-hour rentals</span><a href="about.html#zero-dust">Zero Dust Protocol</a></div>
+      <span>&copy; 2026 FocusRent</span>
+    </div>
   </footer>
 </body>
 </html>
