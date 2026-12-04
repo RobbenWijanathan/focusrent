@@ -6,18 +6,22 @@
   <meta name="description" content="Cinema cameras and lenses for hire in Jakarta. Browse FocusRent equipment, day rates, and rental details.">
   <meta name="theme-color" content="#ffffff">
   <title>FocusRent - Rental Terms</title>
-  <script src="js/script.js" defer></script>
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
-  <link rel="stylesheet" href="css/style.css">
+  <script src="assets/script.js" defer></script>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="service-bar"><span>Jakarta &middot; Since 2014</span><span>24-hour rentals</span><a href="about.html#zero-dust">Zero Dust Protocol</a></div>
+    <div class="service-bar">
+      <span>Jakarta &middot; Since 2014</span>
+      <span>24-hour rentals</span>
+      <a href="about.html#zero-dust">Zero Dust Protocol</a>
+    </div>
     <div class="masthead">
       <a class="logo" href="index.html" aria-label="FocusRent home">FocusRent</a>
       <form class="header-search" role="search" action="catalogue.html" method="get">
-        <img class="search-icon" src="assets/images/search.svg" width="20" height="20" alt="" aria-hidden="true">
+        <img class="search-icon" src="assets/search.svg" width="20" height="20" alt="" aria-hidden="true">
         <input id="search" type="search" name="q" aria-label="Search equipment" placeholder="Search equipment">
         <button type="submit">Search <span aria-hidden="true">&#8594;</span></button>
       </form>
@@ -26,11 +30,33 @@
     <nav class="site-nav" id="main-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="catalogue.html">Catalogue</a>
-      <details class="equipment-menu" id="equipment-menu"><summary>Equipment</summary>
+      <details class="equipment-menu" id="equipment-menu">
+        <summary>Equipment</summary>
         <div class="mega-menu">
-          <div><h2>By category</h2><a href="catalogue.html?category=cinema">Cinema cameras</a><a href="catalogue.html?category=digital">Digital cameras</a><a href="catalogue.html?category=lens">Lenses</a><a href="catalogue.html?category=lens&amp;q=set">Lens sets</a></div>
-          <div><h2>By brand</h2><div class="menu-brands"><a href="catalogue.html?brand=ARRI">ARRI</a><a href="catalogue.html?brand=Sony">Sony</a><a href="catalogue.html?brand=Canon">Canon</a><a href="catalogue.html?brand=Blackmagic%20Design">Blackmagic Design</a><a href="catalogue.html?brand=Zeiss">Zeiss</a><a href="catalogue.html?brand=Cooke">Cooke</a><a href="catalogue.html?brand=GoPro">GoPro</a><a href="catalogue.html?brand=Insta360">Insta360</a></div></div>
-          <a class="menu-feature" href="booking.html?equipment=alexa-35"><img src="assets/images/alexa-35.png" alt="ARRI ALEXA 35"><span>ARRI ALEXA 35 <span aria-hidden="true">&#8599;</span></span></a>
+          <div>
+            <h2>By category</h2>
+            <a href="catalogue.html?category=cinema">Cinema cameras</a>
+            <a href="catalogue.html?category=digital">Digital cameras</a>
+            <a href="catalogue.html?category=lens">Lenses</a>
+            <a href="catalogue.html?category=lens&amp;q=set">Lens sets</a>
+          </div>
+          <div>
+            <h2>By brand</h2>
+            <div class="menu-brands">
+              <a href="catalogue.html?brand=ARRI">ARRI</a>
+              <a href="catalogue.html?brand=Sony">Sony</a>
+              <a href="catalogue.html?brand=Canon">Canon</a>
+              <a href="catalogue.html?brand=Blackmagic%20Design">Blackmagic Design</a>
+              <a href="catalogue.html?brand=Zeiss">Zeiss</a>
+              <a href="catalogue.html?brand=Cooke">Cooke</a>
+              <a href="catalogue.html?brand=GoPro">GoPro</a>
+              <a href="catalogue.html?brand=Insta360">Insta360</a>
+            </div>
+          </div>
+          <a class="menu-feature" href="booking.html?equipment=alexa-35">
+            <img src="assets/alexa-35.webp" alt="ARRI ALEXA 35">
+            <span>ARRI ALEXA 35 <span aria-hidden="true">&#8599;</span></span>
+          </a>
         </div>
       </details>
       <a href="about.html">About</a>
@@ -41,7 +67,6 @@
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Rental terms</span></nav>
     <section class="page-heading"><h1>Rental terms</h1></section>
     <div class="terms-content">
-      <nav class="terms-nav" aria-label="Rental information"><a href="#rental-terms">Terms</a><a href="#rental-faq">FAQ</a></nav>
       <section class="terms-section" id="rental-terms" aria-labelledby="terms-title">
         <h2 id="terms-title">Terms</h2>
         <div class="policy-groups">
@@ -70,7 +95,7 @@
       </section>
       <section class="terms-section" id="rental-faq" aria-labelledby="faq-title">
         <h2 id="faq-title">FAQ</h2>
-        <details class="policy"><summary><h3>How do I book?</h3></summary><p>Choose equipment in the <a href="catalogue.html">catalogue</a>, then complete the <a href="booking.html">booking form</a>. The form prepares your request. Availability and collection details need written confirmation.</p></details>
+        <details class="policy" open><summary><h3>How do I book?</h3></summary><p>Choose equipment in the <a href="catalogue.html">catalogue</a>, then complete the <a href="booking.html">booking form</a>. The form prepares your request. Availability and collection details need written confirmation.</p></details>
         <details class="policy"><summary><h3>Is a lens included with a camera?</h3></summary><p>Camera bodies and lenses are rented separately unless listed as a set. Confirm the included accessories before collection.</p></details>
         <details class="policy"><summary><h3>Can I extend my rental?</h3></summary><p>Ask before your return time. Extensions depend on availability and need confirmation.</p></details>
       </section>
@@ -78,7 +103,12 @@
   </main>
   <footer class="site-footer">
     <a class="logo" href="index.html">FocusRent</a>
-    <nav class="footer-links" aria-label="Footer navigation"><a href="catalogue.html">Catalogue</a><a href="booking.html">Booking</a><a href="about.html">About</a><a href="terms.html">Rental terms</a></nav>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="catalogue.html">Catalogue</a>
+      <a href="booking.html">Booking</a>
+      <a href="about.html">About</a>
+      <a href="terms.html" aria-current="page">Rental terms</a>
+    </nav>
     <span class="copyright">&copy; 2026 FocusRent</span>
   </footer>
 </body>

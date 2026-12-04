@@ -1,5 +1,5 @@
 FOCUSRENT — REFERENCES
-Accessed 27 November 2026.
+Original sources accessed 27 November 2026. Figma references added 4 December 2026.
 
 ASSIGNMENT
 O272-COMP6800-DX01-00.docx — BINUS Human and Computer Interaction project brief supplied by the user. Company name, Jakarta location, establishment in 2014, and Zero Dust Protocol originate in this fictional case. Detailed protocol steps are original demonstration copy.
@@ -49,69 +49,71 @@ Age 18+, 1–30 days, late fees, inspection process and other operational/legal 
 
 PHOTOGRAPHY AND PRODUCT ASSETS
 Product photographs remain the property of their respective owners. Included for this educational demonstration; no endorsement or commercial reuse licence is claimed. Film-set imagery illustrates filmmaking and is not presented as a photograph of FocusRent premises or employees.
-Blackmagic Design supplies on-set.jpg, camera-detail.jpg and the three Pocket camera images.
-ZEISS supplies zeiss-cp3.jpg (the pictured CP.3 XD 18mm lens).
+Blackmagic Design supplies on-set.webp, camera-detail.webp and the three Pocket camera images.
+ZEISS supplies zeiss-cp3.webp (the pictured CP.3 XD 18mm lens).
 Other product images were retrieved from Baraka Media Cinema's public catalogue. Its Canon Sumire photograph shows the 24mm model, and its VESPID photograph shows the original VESPID family, despite the supplier card being labelled VESPID II. The demonstration names follow the pictured equipment.
 
 LOCAL FILE → ORIGINAL ASSET URL
 
-assets/images/on-set.jpg
+assets/on-set.webp
 https://images.blackmagicdesign.com/images/products/blackmagicpocketcinemacamera/landing/uses/uses-md.jpg?_v=1652932976
 
-assets/images/camera-detail.jpg
+assets/camera-detail.webp
 https://images.blackmagicdesign.com/images/products/blackmagicpocketcinemacamera/landing/design/design-1.jpg?_v=1620884101
 
-assets/images/pocket-4k.jpg
+assets/pocket-4k.webp
 https://images.blackmagicdesign.com/images/products/blackmagicpocketcinemacamera/product-grid/blackmagic-pocket-cinema-camera-4k.jpg?_v=1709252069
 
-assets/images/pocket-6k-g2.jpg
+assets/pocket-6k-g2.webp
 https://images.blackmagicdesign.com/images/products/blackmagicpocketcinemacamera/product-grid/blackmagic-pocket-cinema-camera-6k-g2.jpg?_v=1709252069
 
-assets/images/pocket-6k-pro.jpg
+assets/pocket-6k-pro.webp
 https://images.blackmagicdesign.com/images/products/blackmagicpocketcinemacamera/product-grid/blackmagic-pocket-cinema-camera-6k-pro.jpg?_v=1709252069
 
-assets/images/alexa-35.png
+assets/alexa-35.webp
 https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/arri-alexa-35-s35-1794984437387-1794984438675.png
 
-assets/images/burano.jpg
+assets/burano.webp
 https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/sony-burano-8-6k-ff-1794984436942-1794984437987.jpg
 
-assets/images/fx6.webp
+assets/fx6.webp
 https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/sony-fx6-cinema-line-ff-1794984439923-1794984440495.webp
 
-assets/images/fx3a.png
+assets/fx3a.webp
 https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/sony-fx3a-cinema-line-ff-1794984443803-1794984445163.png
 
-assets/images/cooke-sp3.jpg
+assets/cooke-sp3.webp
 https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/cooke-sp3-prime-lens-set-1794984492046-1794984492825.jpg
 
-assets/images/canon-sumire.jpg
+assets/canon-sumire.webp
 https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/canon-sumire-prime-lens-package-17949844-1794984498823.jpg
 
-assets/images/vespid.jpg
+assets/vespid.webp
 https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/dzo-vespid-prime-ii-lens-set-17949844798-1794984482695.jpg
 
-assets/images/zeiss-cp3.jpg
+assets/zeiss-cp3.webp
 https://www.zeiss.com/content/dam/pno/images/cinematography/products/compact-prime-cp-3-lenses/product-slideshow/zeiss-compact-prime-cp-3-lenses-product-01.jpg/_jcr_content/renditions/original.image_file.768.576.file/zeiss-compact-prime-cp-3-lenses-product-01.jpg
 
-assets/images/gopro-13.png
+assets/gopro-13.webp
 https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/gopro-hero-13-black-edition-179498444927-1794984451253.png
 
-assets/images/insta-x5.png
+assets/insta-x5.webp
 https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/insta-360-x5-1794984449861-1794984452542.png
 
-assets/images/canon-c50.webp
+assets/canon-c50.webp
 https://ogxbcciittvmfxpyjvwc.supabase.co/storage/v1/object/public/cms-images/canon-eos-c50-7k-ff-1794984441094-1794984441879.webp
 
-DESIGN REFINEMENT
-User-supplied Kick Game screenshots: centered masthead with search and booking utilities, secondary navigation with equipment menu, wide hero, horizontal image shortcuts, category tiles, catalogue grid, and two-column equipment preview / booking form.
-Original FocusRent implementation. No Kick Game source code or shoe assets used.
-Arial and Helvetica use local system fonts. White interface, black text and solid red accents.
-No theme toggle or browser storage is used. Reservations remain front-end-only.
 
-28 November 2026 refinement:
-User-supplied Kick Game screenshot informed the search control, rectangular buttons, image panels, and soft hero-edge treatment. The hero blur and dissolve use CSS over the existing local on-set.jpg photograph.
-assets/images/search.svg is an original magnifying-glass icon drawn for this project.
-The About page reuses the credited local Blackmagic Design, ARRI ALEXA 35, and Cooke SP3 photographs. Images illustrate filmmaking and rental equipment; they do not depict FocusRent staff or facilities.
-FAQ answers summarize the existing demonstration rental policies. All rental limits and fees remain fictional sample policies.
-assets/images/favicon.svg is an original FR. monogram using the logo's Arial/Helvetica lettering, black type, and #d71920 red dot. Rental policies are grouped by booking requirements, rental period and returns, equipment care, and liability and legal terms.
+FIGMA REFERENCE AND IMPLEMENTATION
+FocusRent - Main Screens.pdf and FocusRent Figma Screenshot.webp, supplied by the user on 4 December 2026.
+PDF: https://chatgpt.com/library?file_id=libfile_aa98ac47236c81919144702105adcf91&account_id=personal
+Assignment: O272-COMP6800-DX01-00(1).docx, supplied by the user.
+
+The five-page structure, white catalogue, equipment order, booking layout, About photo layout, and grouped rental policies follow the supplied Figma design.
+Intentional differences: the website uses a red Search button instead of black, solid red photo edges instead of blurred red shadows, and slightly tighter spacing. The mobile navigation and stacked layouts adapt the desktop design to small screens.
+Arial/Helvetica are system fonts. No downloaded fonts, frameworks, backend, or external API calls are used.
+
+assets/search.svg and assets/favicon.svg are original icons made for this project. The favicon uses the logo's FR lettering and #d71920 dot.
+All supplied product and set photographs were converted to WebP and resized where needed; source links above remain unchanged.
+assets/lens-care.webp, assets/camera-collection.webp, assets/catalogue-banner.webp, and assets/lens-banner.webp were extracted from the supplied Figma PDF. Their original external source URLs were not supplied. They illustrate filmmaking and equipment care, rather than FocusRent premises or employees.
+Rental prices, age limits, late fees and operating policies remain fictional examples. The booking form prepares a request locally without sending it or storing personal information.
