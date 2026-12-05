@@ -9,7 +9,8 @@ No external Typst packages are required.
 Compile from this folder using Typst 0.14 or later:
   typst compile FocusRent-Documentation.typ FocusRent-Documentation.pdf
 
-The layout uses DM Sans when available, with Arial as a fallback.
+The document uses Arial, with Consolas for filenames and code.
+Colours match the website: black #111111, white #ffffff, and red #d71920.
 The checked PDF is delivered separately as FocusRent-Documentation.pdf.
 
 Screenshots are from the local website and the supplied Figma exports.
