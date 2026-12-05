@@ -1,0 +1,16 @@
+FocusRent documentation
+Author: Robben Wijanathan
+NIM: 2802461681
+
+Open FocusRent-Documentation.typ to edit the document.
+Keep the assets folder beside the .typ file.
+No external Typst packages are required.
+
+Compile from this folder using Typst 0.14 or later:
+  typst compile FocusRent-Documentation.typ FocusRent-Documentation.pdf
+
+The layout uses DM Sans when available, with Arial as a fallback.
+The checked PDF is delivered separately as FocusRent-Documentation.pdf.
+
+Screenshots are from the local website and the supplied Figma exports.
+All contact details shown in the booking screenshots are demo data.
