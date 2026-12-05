@@ -125,15 +125,3 @@ Open `index.html` in a browser with JavaScript enabled. Keep the HTML files and 
 
 This is the original booking design. The Figma exports include the main pages, menus, equipment details, and booking states. The website follows the same flow with some layout changes. It uses editable dates and an on-page summary instead of the review dialog shown in Figma.
 
-= Checks and limits
-Browser checks on 5 Dec 2026 covered:
-- Search, combined filters, empty results, and clearing filters.
-- Selected equipment, price calculation, return dates, form errors, review, and reset.
-- Opening terms, using the mobile menu, and closing it with Escape.
-
-No JavaScript errors appeared during those checks. The mobile catalogue had no horizontal overflow at 390 px wide. No user study or full accessibility audit was done.
-
-There is no database, live stock check, saved booking history, payment, or message delivery. The next steps are to add booking storage and availability checks, then test the flow with real users.
-
-= References
-The supplied Figma screenshot, `FocusRent - Main Screens.pdf`, `FocusRent - Web.pdf`, and the website's HTML, CSS, and JavaScript. The screenshots show the working website, except the Figma design above. Contact details shown in the form are demo data.
